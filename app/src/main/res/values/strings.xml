@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">pr22</string>
+    <string name="epyfnm">Узнать подробнее</string>
+    <string name="это">Это экран со списком</string>
+    <string name="начать">Начать</string>
+    <string name="добро">Добро пожаловать!</string>
+    <string name="это1">Это экран со списком</string>
+    <string name="узн">Узнать подробнее</string>
+    <string name="дбр">Добро пожаловать!</string>
+    <string name="нчть">Начать</string>
+    <string name="инфо1">Подробная информация о котике</string>
+    <string name="нзд">Назад</string>
+</resources>
